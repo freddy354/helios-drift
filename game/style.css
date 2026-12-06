@@ -1,0 +1,33 @@
+/* HELIOS DRIFT — style.css
+   One job: make the 960x540 canvas fill the desktop viewport,
+   centred on a deep-space page, with no scrollbars. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #04060f;
+  overflow: hidden;
+}
+
+#stage {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  /* Keep the 16:9 canvas as large as the viewport allows. */
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  background: #04060f;
+  cursor: crosshair;
+}
