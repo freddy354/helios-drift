@@ -1,6 +1,8 @@
 # HELIOS DRIFT
 
-![make.fun](https://img.shields.io/badge/make.fun-best--space--exploration--game-blue)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/freddy354/helios-drift/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/freddy354/helios-drift/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
 A 2D space exploration game in pure Canvas 2D — no libraries, no bundler, no build step, no external assets. Everything is drawn procedurally; every sound is synthesized with WebAudio. Zero network requests while playing.
 
